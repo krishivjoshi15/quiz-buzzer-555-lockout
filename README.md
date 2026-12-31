@@ -5,6 +5,7 @@ A quiz buzzer for four teams. Whoever presses first gets their LED on, and the o
 Made for our Digital Circuits Lab at PDEU, under the guidance of Dr. Arpan Desai.
 
 ![Circuit diagram](circuit-diagram.png)
+![Breadboard](breadboard.jpeg)
 
 ## How it works
 
